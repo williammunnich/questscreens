@@ -1,0 +1,125 @@
+{
+ "_about": "Buttons of the in-headset menu (MenuPanel.cs), two per row, in this order. id is what MenuPanel.cs acts on; label is drawn into Assets/Textures/MenuLabels.png by tools/make-menu-labels.swift (one label per strip, same order). Change both together: edit this file, run the tool, rebuild. Lock buttons are blue while locked.",
+ "items": [
+  {
+   "id": "cal_keyboard",
+   "label": "Calibrate keyboard"
+  },
+  {
+   "id": "lock_keyboard",
+   "label": "Lock keyboard"
+  },
+  {
+   "id": "cal_trackpad",
+   "label": "Calibrate trackpad"
+  },
+  {
+   "id": "lock_trackpad",
+   "label": "Lock trackpad"
+  },
+  {
+   "id": "cal_desk",
+   "label": "Calibrate desk"
+  },
+  {
+   "id": "lock_desk",
+   "label": "Lock desk"
+  },
+  {
+   "id": "cal_screen",
+   "label": "Place screen"
+  },
+  {
+   "id": "lock_screen",
+   "label": "Lock screen"
+  },
+  {
+   "id": "lock_all",
+   "label": "Lock all screens"
+  },
+  {
+   "id": "keyboard",
+   "label": "Keyboard"
+  },
+  {
+   "id": "desk",
+   "label": "Desk"
+  },
+  {
+   "id": "hands",
+   "label": "Hands"
+  },
+  {
+   "id": "laser",
+   "label": "Laser"
+  },
+  {
+   "id": "touch",
+   "label": "Touchscreen"
+  },
+  {
+   "id": "pinch",
+   "label": "Pinch click"
+  },
+  {
+   "id": "swipes",
+   "label": "Swipe gestures"
+  },
+  {
+   "id": "screen_bigger",
+   "label": "Screen bigger"
+  },
+  {
+   "id": "screen_smaller",
+   "label": "Screen smaller"
+  },
+  {
+   "id": "reset_keyboard",
+   "label": "Reset keyboard + desk"
+  },
+  {
+   "id": "screen_here",
+   "label": "Bring screen here"
+  },
+  {
+   "id": "edit",
+   "label": "Edit mode (move arrows)"
+  },
+  {
+   "id": "add_screen",
+   "label": "Add screen"
+  },
+  {
+   "id": "remove_screen",
+   "label": "Remove screen"
+  },
+  {
+   "id": "reset_home",
+   "label": "Reset to home"
+  },
+  {
+   "id": "save_good",
+   "label": "Save as good layout"
+  },
+  {
+   "id": "reset_good",
+   "label": "Reset to good layout"
+  },
+  {
+   "id": "lake",
+   "label": "Lake view"
+  },
+  {
+   "id": "turn_view",
+   "label": "Turn view"
+  },
+  {
+   "id": "record",
+   "label": "Record video"
+  },
+  {
+   "id": "close",
+   "label": "Close menu"
+  }
+ ]
+}

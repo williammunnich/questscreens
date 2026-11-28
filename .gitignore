@@ -1,0 +1,15 @@
+*.app
+tmp/
+snapshot*.png
+.DS_Store
+
+# Unity project: only Assets, Packages and ProjectSettings belong in git.
+unity/Library/
+unity/Temp/
+unity/Logs/
+unity/obj/
+unity/Build/
+unity/UserSettings/
+unity/*.csproj
+unity/*.sln
+unity/.utmp/

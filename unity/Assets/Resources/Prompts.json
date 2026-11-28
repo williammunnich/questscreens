@@ -1,0 +1,75 @@
+{
+ "_about": "Instruction texts shown in the headset during calibration (Calibration.cs), drawn into Assets/Textures/PromptLabels.png by tools/make-menu-labels.swift (run with: swift tools/make-menu-labels.swift unity/Assets/Resources/Prompts.json unity/Assets/Textures/PromptLabels.png). Calibration.cs refers to them by id. voice = the sentence spoken when the prompt appears; tools/make-voice-prompts.sh turns it into Assets/Resources/Voice/<id>.wav with macOS 'say'.",
+ "items": [
+  {
+   "id": "kb_esc",
+   "label": "Keyboard: press  esc  with your index finger",
+   "voice": "Keyboard. Press escape with your index finger."
+  },
+  {
+   "id": "kb_right",
+   "label": "Now press the  ▶  right-arrow key",
+   "voice": "Now press the right arrow key."
+  },
+  {
+   "id": "tp_1",
+   "label": "Trackpad: click near its top-left corner",
+   "voice": "Trackpad. Click near its top left corner."
+  },
+  {
+   "id": "tp_2",
+   "label": "Click near the top-right corner",
+   "voice": "Now the top right corner."
+  },
+  {
+   "id": "tp_3",
+   "label": "Click near the bottom-right corner",
+   "voice": "Now the bottom right corner."
+  },
+  {
+   "id": "tp_4",
+   "label": "Click near the bottom-left corner",
+   "voice": "And the bottom left corner."
+  },
+  {
+   "id": "desk_1",
+   "label": "Desk: touch the front-left corner, hold still",
+   "voice": "Desk. Touch the front left corner, and hold still until the ring is full."
+  },
+  {
+   "id": "desk_2",
+   "label": "Touch the front-right corner, hold still",
+   "voice": "Now the front right corner."
+  },
+  {
+   "id": "desk_3",
+   "label": "Touch the back-right corner, hold still",
+   "voice": "Now the back right corner."
+  },
+  {
+   "id": "desk_4",
+   "label": "Touch the back-left corner, hold still",
+   "voice": "And the back left corner."
+  },
+  {
+   "id": "scr_1",
+   "label": "Screen: touch where its top-left goes, hold still",
+   "voice": "Screen. Touch where its top left corner should go, and hold still."
+  },
+  {
+   "id": "scr_2",
+   "label": "Touch where its bottom-right goes, hold still",
+   "voice": "Now where its bottom right corner should go."
+  },
+  {
+   "id": "done",
+   "label": "Done, lined up and locked",
+   "voice": "Done. Lined up and locked."
+  },
+  {
+   "id": "hands",
+   "label": "Keep your hand in view",
+   "voice": "Keep your hand in view."
+  }
+ ]
+}
